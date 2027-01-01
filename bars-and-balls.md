@@ -1,15 +1,15 @@
 ---
-title: Política de privacidad — Bars & Balls
+title: Política de privacidad — Nullslot
 ---
 
-# Política de privacidad — Bars & Balls
+# Política de privacidad — Nullslot
 
-**Última actualización: 3 de octubre de 2026**
+**Última actualización: 1 de enero de 2027**
 
 
 ## Quién es el responsable
 
-Bars & Balls lo desarrolla **Loregiver**.
+Nullslot (antes llamado Bars & Balls) lo desarrolla **Loregiver**.
 
 Contacto: **soporte@vbedits.com**
 
@@ -133,7 +133,7 @@ vuelva a aparecer.
 
 ## Menores
 
-Bars & Balls no está dirigido a menores de 13 años y no recoge a sabiendas
+Nullslot no está dirigido a menores de 13 años y no recoge a sabiendas
 datos de menores. Si crees que un menor a tu cargo ha proporcionado datos,
 escribe a **soporte@vbedits.com**.
 
@@ -175,13 +175,13 @@ Play.
 ---
 ---
 
-# Privacy Policy — Bars & Balls
+# Privacy Policy — Nullslot
 
-**Last updated: 3 October 2026**
+**Last updated: 1 January 2027**
 
 ## Who is responsible
 
-Bars & Balls is developed by **Loregiver**.
+Nullslot (formerly called Bars & Balls) is developed by **Loregiver**.
 
 Contact: **soporte@vbedits.com**
 
@@ -288,7 +288,7 @@ ad-based continue still works with non-personalised ads.
 
 ## Children
 
-Bars & Balls is not directed at children under 13 and does not knowingly
+Nullslot is not directed at children under 13 and does not knowingly
 collect data from children. If you believe a child in your care has provided
 data, write to **soporte@vbedits.com**.
 
