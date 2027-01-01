@@ -1,14 +1,14 @@
 ---
-title: Condiciones del servicio — Bars & Balls
+title: Condiciones del servicio — Nullslot
 ---
 
-# Condiciones del servicio — Bars & Balls
+# Condiciones del servicio — Nullslot
 
-**Última actualización: 25 de septiembre de 2026**
+**Última actualización: 1 de enero de 2027**
 
 ## Quién ofrece el juego
 
-Bars & Balls lo desarrolla y publica **Loregiver**.
+Nullslot (antes llamado Bars & Balls) lo desarrolla y publica **Loregiver**.
 
 Contacto: **soporte@vbedits.com**
 
@@ -22,7 +22,7 @@ puede retirarse.
 
 ## 1. Aceptación
 
-Al instalar o usar Bars & Balls aceptas estas condiciones. Si no estás de
+Al instalar o usar Nullslot aceptas estas condiciones. Si no estás de
 acuerdo con ellas, no uses el juego.
 
 Estas condiciones se suman a las de Google Play, que son las que rigen la
@@ -31,7 +31,7 @@ descarga y, en su caso, la compra.
 ## 2. Qué puedes hacer con el juego
 
 Se te concede una licencia personal, gratuita, no exclusiva, no transferible y
-revocable para instalar y jugar a Bars & Balls en los dispositivos que
+revocable para instalar y jugar a Nullslot en los dispositivos que
 controles, para uso personal y no comercial.
 
 No se te permite:
@@ -139,7 +139,7 @@ los mecanismos de resolución de conflictos que la ley te reconozca.
 
 This is a summary. The Spanish text above is the binding version.
 
-- Bars & Balls is developed and published by **Loregiver**. Contact:
+- Nullslot (formerly called Bars & Balls) is developed and published by **Loregiver**. Contact:
   **soporte@vbedits.com**.
 - You get a personal, non-commercial licence to install and play the game. You
   may not resell it, decompile it or use tools to alter scores.

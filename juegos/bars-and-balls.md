@@ -1,11 +1,11 @@
 ---
-title: Bars & Balls
+title: Nullslot
 ---
 
-# Bars & Balls
+# Nullslot
 
 Un arcade vertical de reflejos y precisión para Android, desarrollado por
-**Loregiver**.
+**Loregiver**. Antes se llamaba Bars & Balls.
 
 Paquete: `com.jjvilbe.barsandballs` ·
 [Ficha en Google Play](https://play.google.com/store/apps/details?id=com.jjvilbe.barsandballs)
@@ -69,8 +69,8 @@ las mismas bolas y la misma clasificación para todo el mundo.
 
 ## In English
 
-**Bars & Balls** is a vertical arcade game of reflexes and precision for
-Android, made by **Loregiver**.
+**Nullslot** is a vertical arcade game of reflexes and precision for
+Android, made by **Loregiver**. It was formerly called Bars & Balls.
 
 Bars rise from below and each one has a single gap. Drag to move it, slip the
 right colour through, and the bar bursts. Miss, and the stack climbs another

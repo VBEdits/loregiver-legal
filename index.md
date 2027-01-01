@@ -6,7 +6,7 @@ title: Loregiver
 
 Páginas de las aplicaciones publicadas por **Loregiver**.
 
-## Bars & Balls
+## Nullslot
 
 Un arcade vertical de reflejos y precisión para Android.
 
